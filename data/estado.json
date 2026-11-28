@@ -531,17 +531,6 @@
    "id": "1795606059929"
   },
   {
-   "nome": "Jogo de Chaves de Precisão 115 Peças",
-   "preco": "R$27,99",
-   "preco_antigo": "",
-   "desconto": "45%",
-   "imagem": "https://down-bs-br.img.susercontent.com/sg-11134201-8257t-ms7c4j0v7gueac",
-   "link": "https://s.shopee.com.br/4qHU6bKXZY",
-   "url": "https://shopee.com.br/opaanlp/1547311235/58216757516?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmQAAAAyZeycOOqS8nqMlQsvoEpB18iVyeU7uOs9LECh_oMajYtkRx7Qz43gJusiSBNC6SwkpGx4b2oxSP5h3MNQjZPX0d0JOwjRkXB8jWM204rxV1NKV3uLsNrxBm_SQI0kf7MaojYIKlztU5LdNgO4od-boj5kSEvF4T5ez7Acv97nhIq8qPcQlXSXvagCU7TMsOpkl-rzaeg&mmp_pid=an_18303930133&uls_trackid=577aaqpn01cc&utm_campaign=id_9Yu9ErocVU9&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fwiwo6zkz7n7",
-   "loja": "Shopee",
-   "id": "1795606069173"
-  },
-  {
    "nome": "Bolsa Feminina 3 em 1 Vira Mochila",
    "preco": "R$37,28",
    "preco_antigo": "",
@@ -1626,8 +1615,16 @@
    "preco": "R$19,99",
    "link": "https://s.shopee.com.br/80EZ45Oyjm",
    "loja": "Shopee"
+  },
+  {
+   "id": "1795606069173",
+   "num": 109,
+   "nome": "Jogo de Chaves de Precisão 115 Peças",
+   "preco": "R$27,99",
+   "link": "https://s.shopee.com.br/4qHU6bKXZY",
+   "loja": "Shopee"
   }
  ],
- "num": 108,
- "ultimo": "2026-11-28 12"
+ "num": 109,
+ "ultimo": "2026-11-28 15"
 }
