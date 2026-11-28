@@ -674,17 +674,6 @@
    "id": "1795779104514"
   },
   {
-   "nome": "Kit Chave Soquete Tipo T 21 Peças",
-   "preco": "R$19,99",
-   "preco_antigo": "",
-   "desconto": "50%",
-   "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-7r98o-m8k1m4oxo3ch81",
-   "link": "https://s.shopee.com.br/80EZ45Oyjm",
-   "url": "https://shopee.com.br/opaanlp/1038022049/21298102492?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmQAAAAxCsO3ASRe1JtVmlQscjma-p8OmKjR1ZmU2S5NnZ9zBc1C5dlF2cjA-DU3uXnZ7XUZMXo6iy7WmoI4lOkemqqxVu47RnkPs4iXt0cDdw_xoZnWOZtpnDi73x7gKSnrsO-08oemQ9vTUxTz0Q7_3bsEOdmuRDPxJzQOK_d16jurrF4Ex5kiQVRQcf4P9EPpCOwY5FPSdQg&mmp_pid=an_18303930133&uls_trackid=577qqt8b00c6&utm_campaign=id_90Tkq2IEQ3V&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fwvv3h3p2uio",
-   "loja": "Shopee",
-   "id": "1795779110130"
-  },
-  {
    "nome": "Kit Árvore de Natal com Letreiro Feliz Natal",
    "preco": "R$29,90",
    "preco_antigo": "",
@@ -1629,8 +1618,16 @@
    "preco": "R$26,59",
    "link": "https://s.shopee.com.br/9V2xMahNNL",
    "loja": "Shopee"
+  },
+  {
+   "id": "1795779110130",
+   "num": 108,
+   "nome": "Kit Chave Soquete Tipo T 21 Peças",
+   "preco": "R$19,99",
+   "link": "https://s.shopee.com.br/80EZ45Oyjm",
+   "loja": "Shopee"
   }
  ],
- "num": 107,
- "ultimo": "2026-11-28 09"
+ "num": 108,
+ "ultimo": "2026-11-28 12"
 }
