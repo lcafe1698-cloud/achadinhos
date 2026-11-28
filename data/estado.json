@@ -641,17 +641,6 @@
    "id": "1795692078685"
   },
   {
-   "nome": "Arandela LED Meia Lua Interna e Externa",
-   "preco": "R$23,99",
-   "preco_antigo": "",
-   "desconto": "",
-   "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-7r98o-lymlrrcxjv1hd4",
-   "link": "https://s.shopee.com.br/2gD17S8NEB",
-   "url": "https://shopee.com.br/opaanlp/294809424/22591676720?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElwAAAAwIRr6tnXi71TUMyrqsjRC-iUEEEi2YyQyK2ZeToRfQo-28G3FCV_3LKgdtKxOhYzTUpQh-mzt0Ilm3p-M8fmKwuhePJ39jFfJKRTCEgi3xpor5MNhXuUjbTn7grY3XF8kJGYdNfhkMibnpAJ9pKqS6k97UBGS-mW45dyqmlXnUsJmgZ0No5yDFIar8jA6G4587934&mmp_pid=an_18303930133&uls_trackid=577ihajk00jl&utm_campaign=id_1GPLb1Vpwn3&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fwpuox243hd9",
-   "loja": "Shopee",
-   "id": "1795692079794"
-  },
-  {
    "nome": "Kit Chave de Fenda de Precisão 32 em 1",
    "preco": "R$15,19",
    "preco_antigo": "",
@@ -1623,8 +1612,16 @@
    "preco": "R$27,99",
    "link": "https://s.shopee.com.br/4qHU6bKXZY",
    "loja": "Shopee"
+  },
+  {
+   "id": "1795692079794",
+   "num": 110,
+   "nome": "Arandela LED Meia Lua Interna e Externa",
+   "preco": "R$23,99",
+   "link": "https://s.shopee.com.br/2gD17S8NEB",
+   "loja": "Shopee"
   }
  ],
- "num": 109,
- "ultimo": "2026-11-28 15"
+ "num": 110,
+ "ultimo": "2026-11-28 18"
 }
