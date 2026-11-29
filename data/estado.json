@@ -245,17 +245,6 @@
    "id": "1794922908337"
   },
   {
-   "nome": "Fone Bluetooth SPOETRY M10 com Redução de Ruído",
-   "preco": "R$58,90",
-   "preco_antigo": "",
-   "desconto": "71%",
-   "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-820l5-msb0d2j5vcw76c",
-   "link": "https://s.shopee.com.br/30pgLf4Xwt",
-   "url": "https://shopee.com.br/opaanlp/1669666744/58202078013?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmQAAAAwVWjgCeTCSOX0jNxEnEcqKgBx_Y0BvVYrSUk01K28OCEFq-gkHsSbKnnc9p8TFjCeqRb9su3lyn_x9NrcZlH9ng8SpU37fVaZXHTUvLW2ouKChvhzZlwD_nEor3TUrSHzbhMZqklGs_sM-vaLpFyMJCCvyY7xunV9roI9WrMmY_yv5xLTOBjysackOt3e0SPnSqcWJjA&mmp_pid=an_18303930133&uls_trackid=575ovvbs00l7&utm_campaign=id_31DsGDJTGBt&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fvh6iw3ot4jq",
-   "loja": "Shopee",
-   "id": "1795088709464"
-  },
-  {
    "nome": "Fone Bluetooth Esportivo Q71",
    "preco": "R$45,90",
    "preco_antigo": "",
@@ -1617,8 +1606,16 @@
    "preco": "R$13,99",
    "link": "https://s.shopee.com.br/3B9G7V1ILU",
    "loja": "Shopee"
+  },
+  {
+   "id": "1795088709464",
+   "num": 112,
+   "nome": "Fone Bluetooth SPOETRY M10 com Redução de Ruído",
+   "preco": "R$58,90",
+   "link": "https://s.shopee.com.br/30pgLf4Xwt",
+   "loja": "Shopee"
   }
  ],
- "num": 111,
- "ultimo": "2026-11-28 21"
+ "num": 112,
+ "ultimo": "2026-11-29 09"
 }
