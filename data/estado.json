@@ -498,17 +498,6 @@
    "id": "1795606045514"
   },
   {
-   "nome": "Suporte Magnético de Celular para Carro 360°",
-   "preco": "R$13,99",
-   "preco_antigo": "",
-   "desconto": "50%",
-   "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-820lk-mtjagn536ayqc2",
-   "link": "https://s.shopee.com.br/3B9G7V1ILU",
-   "url": "https://shopee.com.br/opaanlp/1534896372/58216194800?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmQAAAAynTWXP-DIBSGBuvkQiKlFklc-E2CB0Q_x1LZCmY1MziW3jtR8g1Zf6X0Xv34RNTKPKTUHaQtxnJ7pHC3OtBd8BZLc5Oke_UEObLO7vJ7Eh-RD7lNeB5T0YLMZc_IO2zjPM5LaOsAd29U-_sLuetcFbM1J_ensTaI3sMr_D--SwOE0N-_4kQBZ-o-YhFxemzTV60s4J6g&mmp_pid=an_18303930133&uls_trackid=577aaou200s2&utm_campaign=id_5jzQWIPUJtR&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fwiwmo6f4itf",
-   "loja": "Shopee",
-   "id": "1795606050277"
-  },
-  {
    "nome": "Extensor Elástico para Exercícios",
    "preco": "R$15,80",
    "preco_antigo": "",
@@ -1620,8 +1609,16 @@
    "preco": "R$23,99",
    "link": "https://s.shopee.com.br/2gD17S8NEB",
    "loja": "Shopee"
+  },
+  {
+   "id": "1795606050277",
+   "num": 111,
+   "nome": "Suporte Magnético de Celular para Carro 360°",
+   "preco": "R$13,99",
+   "link": "https://s.shopee.com.br/3B9G7V1ILU",
+   "loja": "Shopee"
   }
  ],
- "num": 110,
- "ultimo": "2026-11-28 18"
+ "num": 111,
+ "ultimo": "2026-11-28 21"
 }
