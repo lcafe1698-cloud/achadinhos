@@ -322,17 +322,6 @@
    "id": "1795434125008"
   },
   {
-   "nome": "Kit 18 Organizadores de Gaveta Dobráveis",
-   "preco": "R$31,35",
-   "preco_antigo": "",
-   "desconto": "70%",
-   "imagem": "https://down-bs-br.img.susercontent.com/sg-11134275-81zvj-milnwqrw8em918",
-   "link": "https://s.shopee.com.br/7VIC5ZV53y",
-   "url": "https://shopee.com.br/opaanlp/1573710637/46603534775?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmQAAAAyP7YFTu3plMM-g5fuAzM-DLvjnuBn8aLmyyIjtMRExvDtb_vg7CLgU0ysGkXLzkplAaafkb_NE9rxockgCPh4HJdWXE3GBkBxJXHHrQHuth9qupEdg6pJjcMVPxtp3HXjo6xSPAI1ZTRMqAUh0bZ8OSi5FB3b5ffI6KXotuBha-noMB_LWhWSEvpbtsGsSks_12C_B5Q&mmp_pid=an_18303930133&uls_trackid=576pu4b401jp&utm_campaign=id_7lyppeEQvoH&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fw71u7msuxcf",
-   "loja": "Shopee",
-   "id": "1795434135259"
-  },
-  {
    "nome": "Osso Mordedor para Cachorro",
    "preco": "R$31,99",
    "preco_antigo": "",
@@ -1614,8 +1603,16 @@
    "preco": "R$58,90",
    "link": "https://s.shopee.com.br/30pgLf4Xwt",
    "loja": "Shopee"
+  },
+  {
+   "id": "1795434135259",
+   "num": 113,
+   "nome": "Kit 18 Organizadores de Gaveta Dobráveis",
+   "preco": "R$31,35",
+   "link": "https://s.shopee.com.br/7VIC5ZV53y",
+   "loja": "Shopee"
   }
  ],
- "num": 112,
- "ultimo": "2026-11-29 09"
+ "num": 113,
+ "ultimo": "2026-11-29 12"
 }
