@@ -234,17 +234,6 @@
    "id": "1794922904078"
   },
   {
-   "nome": "Suporte de Mesa para Celular Onda",
-   "preco": "R$13,50",
-   "preco_antigo": "",
-   "desconto": "10%",
-   "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-820lv-mr04c3g1nsatd8",
-   "link": "https://s.shopee.com.br/9V36zysCzd",
-   "url": "https://shopee.com.br/opaanlp/467385117/58259495033?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElwAAAAyUaQYhmeEgOByZ1huweaLCao0uBxeCCb-vsbMZMfPYNGbDOq9zE8UbaT4q4-KvviUiP13_lPECP54dPVGGqJ-kyTZURmXHDD8bbiBIF31C3kCwd1pu6grlbH9svWHNrYImD0yB1I_dW3wOd1ZfuKQ7MtmSi5mU71L6vf6rrMp2ivGkQxgD2HsIHfucFdf0lq9MuLE&mmp_pid=an_18303930133&uls_trackid=57595vt800c4&utm_campaign=id_AaXClVP7aEb&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fv5q4qii86g7",
-   "loja": "Shopee",
-   "id": "1794922908337"
-  },
-  {
    "nome": "Fone Bluetooth Esportivo Q71",
    "preco": "R$45,90",
    "preco_antigo": "",
@@ -1611,8 +1600,16 @@
    "preco": "R$31,35",
    "link": "https://s.shopee.com.br/7VIC5ZV53y",
    "loja": "Shopee"
+  },
+  {
+   "id": "1794922908337",
+   "num": 114,
+   "nome": "Suporte de Mesa para Celular Onda",
+   "preco": "R$13,50",
+   "link": "https://s.shopee.com.br/9V36zysCzd",
+   "loja": "Shopee"
   }
  ],
- "num": 113,
- "ultimo": "2026-11-29 12"
+ "num": 114,
+ "ultimo": "2026-11-29 15"
 }
