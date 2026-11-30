@@ -520,17 +520,6 @@
    "id": "1795692072746"
   },
   {
-   "nome": "Organizador de Bancada para Banheiro e Cozinha",
-   "preco": "R$55,98",
-   "preco_antigo": "",
-   "desconto": "72%",
-   "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-820lh-ms0s6j0shudha5",
-   "link": "https://s.shopee.com.br/7fbh4ad0Ws",
-   "url": "https://shopee.com.br/opaanlp/1862431505/58266398386?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmQAAAAxA5GfQPjX0crFA9tLpcTEGODURTKnvme5Ad_9SlZ9SE03DrCbgbROSgi1xUcMDhsknUTPEuImWNbusmd0EPI7gE0iWcLI_IF1n5jzK5zOqp7NsjXd_Wrw7D_VJjn-QIeCgE9ZgJEBz7EkO6EhGSfbE_GjhhaLlYfzFNN57UvfD38w97AZA4tf5cHkycMIGZcdSzQAY4g&mmp_pid=an_18303930133&uls_trackid=577iha1a000o&utm_campaign=id_56SQKtJ8Ssj&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fwpuog4hk8pw",
-   "loja": "Shopee",
-   "id": "1795692073827"
-  },
-  {
    "nome": "Brinquedo de Pelúcia para Cães e Gatos",
    "preco": "R$26,59",
    "preco_antigo": "",
@@ -1605,8 +1594,16 @@
    "preco": "R$21,99",
    "link": "https://s.shopee.com.br/4fxhbhqyal",
    "loja": "Shopee"
+  },
+  {
+   "id": "1795692073827",
+   "num": 116,
+   "nome": "Organizador de Bancada para Banheiro e Cozinha",
+   "preco": "R$55,98",
+   "link": "https://s.shopee.com.br/7fbh4ad0Ws",
+   "loja": "Shopee"
   }
  ],
- "num": 115,
- "ultimo": "2026-11-29 18"
+ "num": 116,
+ "ultimo": "2026-11-29 21"
 }
