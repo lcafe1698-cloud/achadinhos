@@ -190,17 +190,6 @@
    "id": "1794922886846"
   },
   {
-   "nome": "Laptop Infantil Educativo",
-   "preco": "R$37,99",
-   "preco_antigo": "",
-   "desconto": "50%",
-   "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-820me-mukvjuuebqbmf5",
-   "link": "https://s.shopee.com.br/1W0pTGIFtj",
-   "url": "https://shopee.com.br/opaanlp/1717663781/23094876336?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmQAAAAwWCPX1DaOQAdFYjDhpkcbk4LKsMFqgPMfy9GGUc50HBy2v0OlDjjI5gBzW-2cLyVRVAWNhbfN0_k1PTImVpZrbZksD9TaxNNzUtXhl78BCv_66_Loo1qy-a6qv94BUZG7Ua70r_F1dxiiA4sSJFOtXWIA-hbyCE3Wv3hub5xG0zMDXAU3n81yaUKcM07DW7_AHanyu1Q&mmp_pid=an_18303930133&uls_trackid=57595ul001l1&utm_campaign=id_2cDk4JFqlk1&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fv5q3pkci7p3",
-   "loja": "Shopee",
-   "id": "1794922895468"
-  },
-  {
    "nome": "Labirinto Magnético Educativo Infantil",
    "preco": "R$39,49",
    "preco_antigo": "",
@@ -1914,8 +1903,16 @@
    "preco": "R$37,26",
    "link": "https://s.shopee.com.br/70M0HMX9rN",
    "loja": "Shopee"
+  },
+  {
+   "id": "1794922895468",
+   "num": 123,
+   "nome": "Laptop Infantil Educativo",
+   "preco": "R$37,99",
+   "link": "https://s.shopee.com.br/1W0pTGIFtj",
+   "loja": "Shopee"
   }
  ],
- "num": 122,
- "ultimo": "2026-12-01 09"
+ "num": 123,
+ "ultimo": "2026-12-01 15"
 }
