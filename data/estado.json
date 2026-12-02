@@ -850,17 +850,6 @@
    "id": "1796127589806"
   },
   {
-   "nome": "Prateleira de Canto Adesiva para Banheiro",
-   "preco": "R$24,99",
-   "preco_antigo": "",
-   "desconto": "50%",
-   "imagem": "https://down-bs-br.img.susercontent.com/sg-11134201-7rblv-ln60wfxfkco16a",
-   "link": "https://s.shopee.com.br/4fyDW7DvTt",
-   "url": "https://shopee.com.br/opaanlp/773016601/22592575107?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTElwAAAAz1vjOM-0GrUR9q11iX3qp0LaI9YzPaCsyHQMGr9EONlMUO1FnH_z4nKIpIzl9Xm9wDV5HEGe70RFHPeZOagUfqBbaleGXoElNPAb7pTV_CR00aI8gcsiQGE-0Sl58wPs6DHo_YLTZKdvYFZptDU5I5sKMWqfON8dJEU6GIAPxCR9WRNdTV2HBt8yRB9fujnj_X7mk&mmp_pid=an_18303930133&uls_trackid=578s2d0400ep&utm_campaign=id_2127OPVXwIT&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fxkxk433osao",
-   "loja": "Shopee",
-   "id": "1796127590876"
-  },
-  {
    "nome": "Prateleira Triangular Adesiva Porta Shampoo",
    "preco": "R$18,00",
    "preco_antigo": "",
@@ -2015,8 +2004,16 @@
    "preco": "R$34,90",
    "link": "https://s.shopee.com.br/7AfYUjHCgk",
    "loja": "Shopee"
+  },
+  {
+   "id": "1796127590876",
+   "num": 126,
+   "nome": "Prateleira de Canto Adesiva para Banheiro",
+   "preco": "R$24,99",
+   "link": "https://s.shopee.com.br/4fyDW7DvTt",
+   "loja": "Shopee"
   }
  ],
- "num": 125,
- "ultimo": "2026-12-02 12"
+ "num": 126,
+ "ultimo": "2026-12-02 18"
 }
