@@ -872,17 +872,6 @@
    "id": "1796127591895"
   },
   {
-   "nome": "Vaso Decorativo Nórdico Minimalista",
-   "preco": "R$34,90",
-   "preco_antigo": "",
-   "desconto": "30%",
-   "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-7r98o-m9pv0pe4cm6194",
-   "link": "https://s.shopee.com.br/7AfYUjHCgk",
-   "url": "https://shopee.com.br/opaanlp/1095052406/22193890326?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTEmQAAAAyuIa-d27YTo-ft176Cdlg7jngT9Opw_Gv5055z4-M9IctYCopkQwy6O6wYkuD8sBLpJuzC4UD7dx5DLEdyiiqDL1NFE9UYQ8TghjyE0b5juZmOOfQSA360qBm4FhaQLLYVs3MNcYs5TcuED-ardXtsWi7DSKD59MG5ysp7ErPGJfEL_QoGnhaR6qEansYUxJ8c8MeORQ&mmp_pid=an_18303930133&uls_trackid=578s2d6s00hs&utm_campaign=id_5jb3MYiF8nZ&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fxkxk9vqkf1h",
-   "loja": "Shopee",
-   "id": "1796127593104"
-  },
-  {
    "nome": "Vaso Gatinho Deitado para Suculentas",
    "preco": "R$16,90",
    "preco_antigo": "",
@@ -2018,8 +2007,16 @@
    "preco": "R$37,26",
    "link": "https://s.shopee.com.br/8VAuRarI80",
    "loja": "Shopee"
+  },
+  {
+   "id": "1796127593104",
+   "num": 125,
+   "nome": "Vaso Decorativo Nórdico Minimalista",
+   "preco": "R$34,90",
+   "link": "https://s.shopee.com.br/7AfYUjHCgk",
+   "loja": "Shopee"
   }
  ],
- "num": 124,
- "ultimo": "2026-12-01 21"
+ "num": 125,
+ "ultimo": "2026-12-02 12"
 }
