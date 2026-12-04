@@ -718,17 +718,6 @@
    "id": "1796037469137"
   },
   {
-   "nome": "Escorredor de Louça com Prateleira",
-   "preco": "R$126,25",
-   "preco_antigo": "",
-   "desconto": "46%",
-   "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-820l4-mskx9ro44h6s8a",
-   "link": "https://s.shopee.com.br/9Kk1R7jidq",
-   "url": "https://shopee.com.br/opaanlp/1502033542/58214830960?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmQAAAAzkRW_Jwu2eB-_Co1JRLTE6v-PK_VUFXrcY5ewkqIr5oM6LIZYT_cA6h_ci6FEHYMXTeV_RvTcTg5H5aN0jF-8zVL6TLP9_JZm2WJ90gt8vOV3G93OaqdXRW7BQ1mJTcrChlpoWWWB7s-454-_i__zFYQUfXW15ZzOxWBnuD2K448fNmsCJagX4HwCOraSlBJIlYFYoAw&mmp_pid=an_18303930133&uls_trackid=578jfclu00hp&utm_campaign=id_A2WR6ILZm3t&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fxepwusfbenj",
-   "loja": "Shopee",
-   "id": "1796037479722"
-  },
-  {
    "nome": "Varinha com Polvo para Gatos",
    "preco": "R$13,99",
    "preco_antigo": "",
@@ -2000,8 +1989,16 @@
    "preco": "R$15,39",
    "link": "https://s.shopee.com.br/4qHc4svdsz",
    "loja": "Shopee"
+  },
+  {
+   "id": "1796037479722",
+   "num": 131,
+   "nome": "Escorredor de Louça com Prateleira",
+   "preco": "R$126,25",
+   "link": "https://s.shopee.com.br/9Kk1R7jidq",
+   "loja": "Shopee"
   }
  ],
- "num": 130,
- "ultimo": "2026-12-04 15"
+ "num": 131,
+ "ultimo": "2026-12-04 18"
 }
