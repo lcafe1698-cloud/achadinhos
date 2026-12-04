@@ -806,17 +806,6 @@
    "id": "1796127586735"
   },
   {
-   "nome": "Kit Ferramentas 12 Peças com Chaves de Precisão e Trena",
-   "preco": "R$10,90",
-   "preco_antigo": "",
-   "desconto": "48%",
-   "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-820mf-moo95e4i9udh22",
-   "link": "https://s.shopee.com.br/5VXKVYHEVW",
-   "url": "https://shopee.com.br/opaanlp/1044608462/21997795686?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTEmQAAAAzoD-ycK-a7cJRzLqi_pGcyME3_bRnv1uiJDjKyWGQJAQcD2k0XVfjrOmb4b1yNE9GFVGrrZNoyI_BiV-xYUuIL3euHRrinzxzUqJ_C12HyA8VKIutI3d3b76q7XUYvHdlTWVoI7bKx49peLVyMMrOGBiLdSuoA1ATYNLJsrmAdjnmWeQXBdynbVri2McN8i6Jzihr0Og&mmp_pid=an_18303930133&uls_trackid=578s2cmk00hs&utm_campaign=id_2C8bahoukh7&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fxkxjut3kqwe",
-   "loja": "Shopee",
-   "id": "1796127587767"
-  },
-  {
    "nome": "Luminária Solar 100 LEDs com Sensor",
    "preco": "R$18,99",
    "preco_antigo": "",
@@ -2009,8 +1998,16 @@
    "preco": "R$21,99",
    "link": "https://s.shopee.com.br/gRrx1pwmN",
    "loja": "Shopee"
+  },
+  {
+   "id": "1796127587767",
+   "num": 128,
+   "nome": "Kit Ferramentas 12 Peças com Chaves de Precisão e Trena",
+   "preco": "R$10,90",
+   "link": "https://s.shopee.com.br/5VXKVYHEVW",
+   "loja": "Shopee"
   }
  ],
- "num": 127,
- "ultimo": "2026-12-03 15"
+ "num": 128,
+ "ultimo": "2026-12-04 09"
 }
