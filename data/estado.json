@@ -905,17 +905,6 @@
    "id": "1796218005363"
   },
   {
-   "nome": "Kit Mini Band + Thera Band para Treino",
-   "preco": "R$37,97",
-   "preco_antigo": "",
-   "desconto": "62%",
-   "imagem": "https://down-bs-br.img.susercontent.com/sg-11134201-22090-vt7vk4b5syhv00",
-   "link": "https://s.shopee.com.br/9V3Uu42gUa",
-   "url": "https://shopee.com.br/opaanlp/343946896/20206310857?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTElwAAAAwsv-kXKdNFOlk5cS2IBL_QgXayVvkBRAlhuf56SY4ruaoQJ2DLsPuDtPU1ULQwh4h56a4sqYSwGpQG0O0R6QSQD8RUFedc8HpWDPoXZy8yCwiEp5dMcqFMUT0r85LAMdqWtQc3txOm5pWTpdotd1gxv3heFvEDheSDrkcXnbQxKmDm50cZFH9sCyEnutSerl8gNXo&mmp_pid=an_18303930133&uls_trackid=5794makk00ht&utm_campaign=id_5nlSVPzgFNZ&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fxs6xbjpcjq1",
-   "loja": "Shopee",
-   "id": "1796218006607"
-  },
-  {
    "nome": "Colher de Silicone para Cozinha",
    "preco": "R$12,59",
    "preco_antigo": "",
@@ -1994,8 +1983,16 @@
    "preco": "R$34,99",
    "link": "https://s.shopee.com.br/5fqeHtruuB",
    "loja": "Shopee"
+  },
+  {
+   "id": "1796218006607",
+   "num": 133,
+   "nome": "Kit Mini Band + Thera Band para Treino",
+   "preco": "R$37,97",
+   "link": "https://s.shopee.com.br/9V3Uu42gUa",
+   "loja": "Shopee"
   }
  ],
- "num": 132,
- "ultimo": "2026-12-04 21"
+ "num": 133,
+ "ultimo": "2026-12-05 09"
 }
