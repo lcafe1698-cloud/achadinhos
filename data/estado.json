@@ -586,17 +586,6 @@
    "id": "1795779148057"
   },
   {
-   "nome": "Manta Magnética com Ímãs de Animais",
-   "preco": "R$34,99",
-   "preco_antigo": "",
-   "desconto": "50%",
-   "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-820me-mrq75z0alh5361",
-   "link": "https://s.shopee.com.br/5fqeHtruuB",
-   "url": "https://shopee.com.br/opaanlp/1375026410/23598539195?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmQAAAAxQtIrialuzL6UV4Qh5knUZbKJGyQLVVxNla7vFuWvGCQ_AEBNVqryTpqysLDArnOwPl5yWLLSMPOJCg0rnHRuLRfWchDYQaLDFqWVLPDsZm40ES81RqALn4DCGsZJW0iS1DE8PnEHUL4Zk3FJfYcHVxuzGUD1QWNJ-B18epqlODfQKhQGKms5V4-b1wopgWIg2-YsCZg&mmp_pid=an_18303930133&uls_trackid=577qr1g400c1&utm_campaign=id_9q3HioXu9Y1&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fwvv6y18mv4o",
-   "loja": "Shopee",
-   "id": "1795779153371"
-  },
-  {
    "nome": "Colher de Silicone para Cozinha",
    "preco": "R$12,59",
    "preco_antigo": "",
@@ -1997,8 +1986,16 @@
    "preco": "R$126,25",
    "link": "https://s.shopee.com.br/9Kk1R7jidq",
    "loja": "Shopee"
+  },
+  {
+   "id": "1795779153371",
+   "num": 132,
+   "nome": "Manta Magnética com Ímãs de Animais",
+   "preco": "R$34,99",
+   "link": "https://s.shopee.com.br/5fqeHtruuB",
+   "loja": "Shopee"
   }
  ],
- "num": 131,
- "ultimo": "2026-12-04 18"
+ "num": 132,
+ "ultimo": "2026-12-04 21"
 }
