@@ -25,17 +25,6 @@
    "id": "1793999235029"
   },
   {
-   "nome": "Kit 5 Elásticos de Treino Mini Band + Thera Band",
-   "preco": "R$37,97",
-   "preco_antigo": "",
-   "desconto": "62%",
-   "imagem": "https://down-bs-br.img.susercontent.com/sg-11134201-22090-vt7vk4b5syhv00",
-   "link": "https://s.shopee.com.br/6q28yKHN5s",
-   "url": "https://shopee.com.br/opaanlp/343946896/20206310857?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElwAAAAwzkpc0OryBa2UvsblEpkNzEKPtfmZuVi7_tYBXt_JDY3HyUG8xXomaCy31VvPWjjJx0fq_6OcEl2F5APl-y-9pALwF2ys13hle2A93YT4L5uIMPIy_RvFfitb3_RjsWIOOml2-eNTfH91VuPpeypL42lG6r33p5yNKbcaSifiz9JSCKnTZyrIY7JN2mryLSu3RGb0&mmp_pid=an_18303930133&uls_trackid=5736m03501c1&utm_campaign=id_2C6r5tMaGtZ&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=ftqjd2p4y7kk",
-   "loja": "Shopee",
-   "id": "1794225607373"
-  },
-  {
    "nome": "Elástico Extensor Pull Reducer Multifunção",
    "preco": "R$23,90",
    "preco_antigo": "",
@@ -1991,8 +1980,16 @@
    "preco": "R$37,97",
    "link": "https://s.shopee.com.br/9V3Uu42gUa",
    "loja": "Shopee"
+  },
+  {
+   "id": "1794225607373",
+   "num": 134,
+   "nome": "Kit 5 Elásticos de Treino Mini Band + Thera Band",
+   "preco": "R$37,97",
+   "link": "https://s.shopee.com.br/6q28yKHN5s",
+   "loja": "Shopee"
   }
  ],
- "num": 133,
- "ultimo": "2026-12-05 09"
+ "num": 134,
+ "ultimo": "2026-12-05 12"
 }
