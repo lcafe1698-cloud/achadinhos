@@ -850,17 +850,6 @@
    "id": "1796218000525"
   },
   {
-   "nome": "Kit 5 Colmeias Organizadoras Premium",
-   "preco": "R$29,97",
-   "preco_antigo": "",
-   "desconto": "54%",
-   "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-820lk-mmmkjxjq9ds4b3",
-   "link": "https://s.shopee.com.br/80Eh7Gs14I",
-   "url": "https://shopee.com.br/opaanlp/1573988370/58202584061?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTEmQAAAAxzRymItt31h9H5DrqdoX_NO6w71De3FK_JAaPvFJpi8NFUrHGTxNoFiu5cv9ldQyigFYhwA02N0dg3IAxFnq02Zs4qOtIzoYFf3C4v6iTMe83G_eMHVHx87eaMyxjZagt0Rqr7-3g791Pg8CRmGILZbefPpeU6wnaQxnAvU1ufy7y2EScHRuvsaRc4XKZIQhbOQ2JeMg&mmp_pid=an_18303930133&uls_trackid=5794ma5l01ht&utm_campaign=id_1zRFk7E0ndR&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fxs6wxkcdq4b",
-   "loja": "Shopee",
-   "id": "1796218001994"
-  },
-  {
    "nome": "Brinquedo Interativo para Gatos",
    "preco": "R$15,39",
    "preco_antigo": "",
@@ -1988,8 +1977,16 @@
    "preco": "R$37,97",
    "link": "https://s.shopee.com.br/6q28yKHN5s",
    "loja": "Shopee"
+  },
+  {
+   "id": "1796218001994",
+   "num": 135,
+   "nome": "Kit 5 Colmeias Organizadoras Premium",
+   "preco": "R$29,97",
+   "link": "https://s.shopee.com.br/80Eh7Gs14I",
+   "loja": "Shopee"
   }
  ],
- "num": 134,
- "ultimo": "2026-12-05 12"
+ "num": 135,
+ "ultimo": "2026-12-05 15"
 }
