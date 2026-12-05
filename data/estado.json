@@ -443,17 +443,6 @@
    "id": "1795692071418"
   },
   {
-   "nome": "Brinquedo de Pelúcia para Cães e Gatos",
-   "preco": "R$26,59",
-   "preco_antigo": "",
-   "desconto": "5%",
-   "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-81ztc-mjf7010swsg13a",
-   "link": "https://s.shopee.com.br/9Kjv3fSL8l",
-   "url": "https://shopee.com.br/opaanlp/954431662/58201296557?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElwAAAAwGCgpUAq8ksPhTR5aR2-kkEyANYb_s6tbj9wKghWas8bQ8CdUh5z2kKYpBLdcgfk0Si7CxdcJ09c0ijBdUxQbSoIkcNDwo2tkErjgE812vyIsfvs5sDA4XGVbgZDTGBH4bL_PJEGJ-mzRQPNrFrcVNS2MXK-uR3dR_7brZm4naA1OJbTVay-uzZr-56QJxWg2n-yo&mmp_pid=an_18303930133&uls_trackid=577iha4d00bu&utm_campaign=id_7qRiGYR5uIz&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fwpuoispk3vo",
-   "loja": "Shopee",
-   "id": "1795692074842"
-  },
-  {
    "nome": "Brinquedo para Cachorro Colorido",
    "preco": "R$21,99",
    "preco_antigo": "",
@@ -1985,8 +1974,16 @@
    "preco": "R$29,97",
    "link": "https://s.shopee.com.br/80Eh7Gs14I",
    "loja": "Shopee"
+  },
+  {
+   "id": "1795692074842",
+   "num": 136,
+   "nome": "Brinquedo de Pelúcia para Cães e Gatos",
+   "preco": "R$26,59",
+   "link": "https://s.shopee.com.br/9Kjv3fSL8l",
+   "loja": "Shopee"
   }
  ],
- "num": 135,
- "ultimo": "2026-12-05 15"
+ "num": 136,
+ "ultimo": "2026-12-05 18"
 }
