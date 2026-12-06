@@ -344,17 +344,6 @@
    "id": "1795519096338"
   },
   {
-   "nome": "Kit 14 Pincéis de Maquiagem Profissional",
-   "preco": "R$16,99",
-   "preco_antigo": "",
-   "desconto": "70%",
-   "imagem": "https://down-bs-br.img.susercontent.com/sg-11134201-7rdwo-mc4ahmwbffse1a",
-   "link": "https://s.shopee.com.br/3Vm6VyyrHj",
-   "url": "https://shopee.com.br/opaanlp/960960972/23794212818?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElwAAAAxUUYiLl1yRq8Z-FQyRkXMpqvzPujGvDPaxxNP9N8JFXfoc2F8ak0it4PfMgtO_U0z6L5SXcO1mFHqqnEQqT2JDJfDCYmDSiBSJEIL_gQ_WGAOu89svMIv9sflItGhVxPKejfNu1OlwXtCuhUFeTmKZjWsl5ucerSPMRwavW9zqZz6ZIZjkAL3YF-Xf4S9xs_kUpxg&mmp_pid=an_18303930133&uls_trackid=577aanh900cc&utm_campaign=id_7Y5qS8KVqW1&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fwiwki8dbcdd",
-   "loja": "Shopee",
-   "id": "1795606035998"
-  },
-  {
    "nome": "Kit Sobrancelha Henna Completo",
    "preco": "R$35,91",
    "preco_antigo": "",
@@ -1973,8 +1962,16 @@
    "preco": "R$18,00",
    "link": "https://s.shopee.com.br/5LDPxxUvIG",
    "loja": "Shopee"
+  },
+  {
+   "id": "1795606035998",
+   "num": 140,
+   "nome": "Kit 14 Pincéis de Maquiagem Profissional",
+   "preco": "R$16,99",
+   "link": "https://s.shopee.com.br/3Vm6VyyrHj",
+   "loja": "Shopee"
   }
  ],
- "num": 139,
- "ultimo": "2026-12-06 12"
+ "num": 140,
+ "ultimo": "2026-12-06 15"
 }
