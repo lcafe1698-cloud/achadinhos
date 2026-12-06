@@ -36,17 +36,6 @@
    "id": "1794310106510"
   },
   {
-   "nome": "Prateleira Triangular Adesiva para Banheiro",
-   "preco": "R$18,00",
-   "preco_antigo": "",
-   "desconto": "80%",
-   "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-7r98r-llz0eltvqvau40",
-   "link": "https://s.shopee.com.br/5LDPxxUvIG",
-   "url": "https://shopee.com.br/opaanlp/514564338/19039080725?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElwAAAAwpuKr7SCjtsuV5-fuDVA7zw1-YbTEH7T_1RyM0zRn56cs-SjAg9w-M2Ip7EzieNO8cTQgfMhcCgufwOdwTU4ZSqNzLX52Wqve4U-Oiku4BJy035yWTpN5Wkxr4LD45F7uGpL9sSm5WJiKIJCUFNuA4mgL0anave_n6EkLZY9eRdLuKry-cToKo4XPEbK4SyiBvE9w&mmp_pid=an_18303930133&uls_trackid=573v8ij401c5&utm_campaign=id_5jbjWmVg4i9&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fu9cqmi5e75q",
-   "loja": "Shopee",
-   "id": "1794483350001"
-  },
-  {
    "nome": "Fone de Condução Óssea Esportivo H'Maston F921",
    "preco": "R$42,99",
    "preco_antigo": "",
@@ -1976,8 +1965,16 @@
    "preco": "R$49,58",
    "link": "https://s.shopee.com.br/2BGivewEbV",
    "loja": "Shopee"
+  },
+  {
+   "id": "1794483350001",
+   "num": 139,
+   "nome": "Prateleira Triangular Adesiva para Banheiro",
+   "preco": "R$18,00",
+   "link": "https://s.shopee.com.br/5LDPxxUvIG",
+   "loja": "Shopee"
   }
  ],
- "num": 138,
- "ultimo": "2026-12-06 09"
+ "num": 139,
+ "ultimo": "2026-12-06 12"
 }
