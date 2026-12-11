@@ -135,17 +135,6 @@
    "id": "1794830072738"
   },
   {
-   "nome": "Porta Utensílios de Cozinha Moderno",
-   "preco": "R$31,05",
-   "preco_antigo": "",
-   "desconto": "25%",
-   "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-820m4-mt6ms6ockoasbe",
-   "link": "https://s.shopee.com.br/9KjgnV1gbB",
-   "url": "https://shopee.com.br/opaanlp/1566610473/58268220530?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmQAAAAyc9ctIhuMgKV2SGF8_pv4ljOwk7gKKJsG_sP03lLCJQlhl3bWbyWsDV3FPkgt5fYN_Bab7NzIJ-Et38fiHZhYhUkmlUgkpE42FpYTYyNEnEGsG_fH0bheVWB76p1WWgef3UYw7j-1Vi7Pw9IzHDQba23vpHkC59WY94fTPIWL-ZyvFSOF7-SsnIJnb_ks4rDfQqs6p_g&mmp_pid=an_18303930133&uls_trackid=57595s3m00c3&utm_campaign=id_3GfhZgajNPF&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fv5q1mvep4um",
-   "loja": "Shopee",
-   "id": "1794922869581"
-  },
-  {
    "nome": "Kit 5 Faixas Elásticas para Exercícios",
    "preco": "R$13,50",
    "preco_antigo": "",
@@ -1964,8 +1953,16 @@
    "preco": "R$37,99",
    "link": "https://s.shopee.com.br/40iV4OQyER",
    "loja": "Shopee"
+  },
+  {
+   "id": "1794922869581",
+   "num": 143,
+   "nome": "Porta Utensílios de Cozinha Moderno",
+   "preco": "R$31,05",
+   "link": "https://s.shopee.com.br/9KjgnV1gbB",
+   "loja": "Shopee"
   }
  ],
- "num": 142,
- "ultimo": "2026-12-09 15"
+ "num": 143,
+ "ultimo": "2026-12-10 21"
 }
