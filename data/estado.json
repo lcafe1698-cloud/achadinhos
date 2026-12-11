@@ -157,17 +157,6 @@
    "id": "1794922886846"
   },
   {
-   "nome": "Labirinto Magnético Educativo Infantil",
-   "preco": "R$39,49",
-   "preco_antigo": "",
-   "desconto": "56%",
-   "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-820m6-mvl5gk6idgqr3d",
-   "link": "https://s.shopee.com.br/3qOkFYEFm0",
-   "url": "https://shopee.com.br/opaanlp/1502681481/22294529811?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmQAAAAwR-Uvadbs4Lucpp20q6evP8gebGvhcC7KESbPKy78EFQNgYjYkfYPHJIYrANpjGQYlcewPI-xd14yO7CSCv1TlfBBw0_Hc5quA0ki25zdry_uF2U6UT6AjukEXQCMbrvEBAp6YjwRuFgnK6dftY5nOz_X_r3vet-C3ahLshAtlaYQQMPi9m1K5VCt9xqoovAnxr0CsYA&mmp_pid=an_18303930133&uls_trackid=57595v2800l1&utm_campaign=id_2Ewv6QtR6Dx&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fv5q423k6dod",
-   "loja": "Shopee",
-   "id": "1794922899736"
-  },
-  {
    "nome": "Suporte de Celular Universal 360°",
    "preco": "R$29,99",
    "preco_antigo": "",
@@ -1961,8 +1950,16 @@
    "preco": "R$31,05",
    "link": "https://s.shopee.com.br/9KjgnV1gbB",
    "loja": "Shopee"
+  },
+  {
+   "id": "1794922899736",
+   "num": 144,
+   "nome": "Labirinto Magnético Educativo Infantil",
+   "preco": "R$39,49",
+   "link": "https://s.shopee.com.br/3qOkFYEFm0",
+   "loja": "Shopee"
   }
  ],
- "num": 143,
- "ultimo": "2026-12-10 21"
+ "num": 144,
+ "ultimo": "2026-12-11 12"
 }
