@@ -245,17 +245,6 @@
    "id": "1795434156060"
   },
   {
-   "nome": "Kit 3 Faixas Elásticas Hip Bands",
-   "preco": "R$14,95",
-   "preco_antigo": "",
-   "desconto": "45%",
-   "imagem": "https://down-bs-br.img.susercontent.com/sg-11134201-825zr-mmg1hdm7py4l32",
-   "link": "https://s.shopee.com.br/AUvnf8vhYM",
-   "url": "https://shopee.com.br/opaanlp/1545872929/23194923642?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmQAAAAzfGGyJcQHeXA92rNSltlD0XRyiop08wt3H3MfJW64QBJn-77dCNGTTEtpsbZq7ox2ongvE5VA9NdfNytyGA6_oUMhbHtnYetT4JhIHZWb-qegn5oUqILOLdQHXW9Ngpjx-Sg3c4ihv1gSP54zl2qkzPh1axTTlUI7yEZdq7G1ZNT_7Snn0VvPVSQLvDPPYajuC56YqBw&mmp_pid=an_18303930133&uls_trackid=576pu7bo01f4&utm_campaign=id_86EDIutif6v&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fw71woi7b5d9",
-   "loja": "Shopee",
-   "id": "1795434166293"
-  },
-  {
    "nome": "Escorredor de Louça com Prateleira",
    "preco": "R$126,25",
    "preco_antigo": "",
@@ -1958,8 +1947,16 @@
    "preco": "R$39,49",
    "link": "https://s.shopee.com.br/3qOkFYEFm0",
    "loja": "Shopee"
+  },
+  {
+   "id": "1795434166293",
+   "num": 145,
+   "nome": "Kit 3 Faixas Elásticas Hip Bands",
+   "preco": "R$14,95",
+   "link": "https://s.shopee.com.br/AUvnf8vhYM",
+   "loja": "Shopee"
   }
  ],
- "num": 144,
- "ultimo": "2026-12-11 12"
+ "num": 145,
+ "ultimo": "2026-12-19 15"
 }
