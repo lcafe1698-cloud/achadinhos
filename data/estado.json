@@ -454,17 +454,6 @@
    "id": "1795779142705"
   },
   {
-   "nome": "Notebook Infantil Educativo",
-   "preco": "R$37,99",
-   "preco_antigo": "",
-   "desconto": "50%",
-   "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-820me-mukvjuuebqbmf5",
-   "link": "https://s.shopee.com.br/30pt6zxbHe",
-   "url": "https://shopee.com.br/opaanlp/1717663781/23094876336?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmQAAAAxWpffMW7Xy2Nehna0rxWjHiGCOV-mtrweiYsam6WSD_ORbqalifzPQWCjOokjEcA1CYh1eIZ4l4CjKgCSTl4Z89pORvCdeFx8mcQGOJNTDR6kdGxBHg9WXd_WAI_6CKhGDrAzpGd2iXUt83f14sO1D8u_0IVM0pMtFJPEXDxhdo4tCEKDiws_wwMHTupjn4jahcLlymg&mmp_pid=an_18303930133&uls_trackid=577qr0vf00sh&utm_campaign=id_2EwlNWQDPbV&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fwvv6ijdtybm",
-   "loja": "Shopee",
-   "id": "1795779148057"
-  },
-  {
    "nome": "Colher de Silicone para Cozinha",
    "preco": "R$12,59",
    "preco_antigo": "",
@@ -1949,8 +1938,16 @@
    "preco": "R$29,33",
    "link": "https://s.shopee.com.br/1gKbwdp4ga",
    "loja": "Shopee"
+  },
+  {
+   "id": "1795779148057",
+   "num": 148,
+   "nome": "Notebook Infantil Educativo",
+   "preco": "R$37,99",
+   "link": "https://s.shopee.com.br/30pt6zxbHe",
+   "loja": "Shopee"
   }
  ],
- "num": 147,
- "ultimo": "2026-12-19 21"
+ "num": 148,
+ "ultimo": "2026-12-20 12"
 }
