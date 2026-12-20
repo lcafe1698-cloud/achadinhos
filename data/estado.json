@@ -674,17 +674,6 @@
    "id": "1796127594107"
   },
   {
-   "nome": "Carteira Masculina Compacta",
-   "preco": "R$29,33",
-   "preco_antigo": "",
-   "desconto": "",
-   "imagem": "https://down-bs-br.img.susercontent.com/cn-11134207-820l4-mlrkylw4foxu49",
-   "link": "https://s.shopee.com.br/1gKbwdp4ga",
-   "url": "https://shopee.com.br/opaanlp/1398191099/53557161219?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTEmQAAAAzVKsExE57EKoO9EJWb7YM4NsG7TUfaj-AmvH0Mpriyh5B1itOH23nMjPsp1ZTx9mqdKcjSIt8i8xi-CxcxvoX2Xd91uFxNhSAS-QafCGu7YZdDTumbPQAOp25oKMRYs2fh0R26t8sCxZqhBxi4nY7m-EvzYs3y0FqkygkjOsJuTyjhcEnJQA4dq9NKrRn0yJdUcVqCyQ&mmp_pid=an_18303930133&uls_trackid=578s2ddh01hh&utm_campaign=id_2Y0iY1KdsKH&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fxkxkfq1d5kb",
-   "loja": "Shopee",
-   "id": "1796127595083"
-  },
-  {
    "nome": "Carteira Slim Porta-Cartões Antifurto",
    "preco": "R$23,99",
    "preco_antigo": "",
@@ -1952,8 +1941,16 @@
    "preco": "R$42,98",
    "link": "https://s.shopee.com.br/9074f1CkUy",
    "loja": "Shopee"
+  },
+  {
+   "id": "1796127595083",
+   "num": 147,
+   "nome": "Carteira Masculina Compacta",
+   "preco": "R$29,33",
+   "link": "https://s.shopee.com.br/1gKbwdp4ga",
+   "loja": "Shopee"
   }
  ],
- "num": 146,
- "ultimo": "2026-12-19 18"
+ "num": 147,
+ "ultimo": "2026-12-19 21"
 }
