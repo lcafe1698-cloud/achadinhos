@@ -421,17 +421,6 @@
    "id": "1795779120911"
   },
   {
-   "nome": "Carregador Turbo Tipo C 30W H'Maston",
-   "preco": "R$22,99",
-   "preco_antigo": "",
-   "desconto": "62%",
-   "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-820l9-mrb8qq970zr968",
-   "link": "https://s.shopee.com.br/4Vegtj15JY",
-   "url": "https://shopee.com.br/opaanlp/1847606927/58262951366?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmQAAAAz2m8ZzL0Qf1uv8wFVErB9mQtzvSRnW9jB-80BpGG_pHC4eQK3zVT0qs2nc0Jrv4gw4BNulijXq-JdTY29RHcQE0Xxh15G_5gJp8SBdvmFlun2Kj9R1sbPgmK1nWzQRpuRFO68CgHaisx00SNnkud0mgBIq1hJpE71_EXIi7DqsAHQ5zikR0_Xc7oP622vJZjhuAlWGPA&mmp_pid=an_18303930133&uls_trackid=577qqur900c3&utm_campaign=id_5TxzUaegNwP&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fwvv4saa1njq",
-   "loja": "Shopee",
-   "id": "1795779126235"
-  },
-  {
    "nome": "Kit 2 Bolsas Femininas Transversais",
    "preco": "R$59,90",
    "preco_antigo": "",
@@ -1943,8 +1932,16 @@
    "preco": "R$26,59",
    "link": "https://s.shopee.com.br/8Kr38HiN8G",
    "loja": "Shopee"
+  },
+  {
+   "id": "1795779126235",
+   "num": 150,
+   "nome": "Carregador Turbo Tipo C 30W H'Maston",
+   "preco": "R$22,99",
+   "link": "https://s.shopee.com.br/4Vegtj15JY",
+   "loja": "Shopee"
   }
  ],
- "num": 149,
- "ultimo": "2026-12-22 15"
+ "num": 150,
+ "ultimo": "2026-12-24 18"
 }
