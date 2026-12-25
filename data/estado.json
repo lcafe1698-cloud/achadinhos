@@ -267,17 +267,6 @@
    "id": "1795519072615"
   },
   {
-   "nome": "Varinha com Polvo para Gatos",
-   "preco": "R$13,99",
-   "preco_antigo": "",
-   "desconto": "",
-   "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-81ztc-mjs3ost4lb7q2b",
-   "link": "https://s.shopee.com.br/6VPgUbeGeb",
-   "url": "https://shopee.com.br/opaanlp/954431662/58201622757?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElwAAAAytTxWhtpGQIxCrRrTiOsivXwlspYgrq73FytXQ_p8U9h6jIRcfj81BqvOfMC0B5z-W26b77CRzAz3DH6-1SGtSVp29S_sa19EhfQugtTpNc6m0MIR3gSX1KUqQzXquw-XTJKlsQYUuDE6kafjKLAP3Lx02PE5-gzTpwc6v7Gw5fdwWx7fGlhybuvkkmJqfJslQa6Q&mmp_pid=an_18303930133&uls_trackid=57721bfp00bq&utm_campaign=id_7qdy9q17lkX&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fwcwccqqje8f",
-   "loja": "Shopee",
-   "id": "1795519077180"
-  },
-  {
    "nome": "Fita LED a Pilha 2m 120 LEDs",
    "preco": "R$18,00",
    "preco_antigo": "",
@@ -1940,8 +1929,16 @@
    "preco": "R$22,99",
    "link": "https://s.shopee.com.br/4Vegtj15JY",
    "loja": "Shopee"
+  },
+  {
+   "id": "1795519077180",
+   "num": 151,
+   "nome": "Varinha com Polvo para Gatos",
+   "preco": "R$13,99",
+   "link": "https://s.shopee.com.br/6VPgUbeGeb",
+   "loja": "Shopee"
   }
  ],
- "num": 150,
- "ultimo": "2026-12-24 18"
+ "num": 151,
+ "ultimo": "2026-12-25 12"
 }
