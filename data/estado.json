@@ -520,17 +520,6 @@
    "id": "1796037469137"
   },
   {
-   "nome": "Varinha com Polvo para Gatos",
-   "preco": "R$13,99",
-   "preco_antigo": "",
-   "desconto": "",
-   "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-81ztc-mjs3ost4lb7q2b",
-   "link": "https://s.shopee.com.br/5fqj4Pwnj8",
-   "url": "https://shopee.com.br/opaanlp/954431662/58201622757?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTElwAAAAzVeYrYTQIkpLfzIm01y-YV8Exv4v5dbLXc7PSHSOQZ0HPE866r3KWiWwloN8Qcoj5OBH-Ft9qHHRkDUaZKTggoG-daO_iEic-2Mfug1pnMSgd9Qyd0DX4s9gIlAYrtqE4gikLweOpXqHv5dUzWyqwNqlsCO7n-765FtDj2aeD04PokedCOUYHd5f-roua7PAzmBr4&mmp_pid=an_18303930133&uls_trackid=578jfe7401f2&utm_campaign=id_A27ylyeYDcH&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fxepy4iixups",
-   "loja": "Shopee",
-   "id": "1796037495362"
-  },
-  {
    "nome": "Kit Marca Texto com Borracha na Ponta",
    "preco": "R$24,79",
    "preco_antigo": "",
@@ -1934,8 +1923,16 @@
    "preco": "R$10,90",
    "link": "https://s.shopee.com.br/9Kjf6kP9zP",
    "loja": "Shopee"
+  },
+  {
+   "id": "1796037495362",
+   "num": 153,
+   "nome": "Varinha com Polvo para Gatos",
+   "preco": "R$13,99",
+   "link": "https://s.shopee.com.br/5fqj4Pwnj8",
+   "loja": "Shopee"
   }
  ],
- "num": 152,
- "ultimo": "2026-12-25 21"
+ "num": 153,
+ "ultimo": "2026-12-26 15"
 }
