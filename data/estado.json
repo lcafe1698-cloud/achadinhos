@@ -454,17 +454,6 @@
    "id": "1796037437931"
   },
   {
-   "nome": "Kit Meias Cano Alto Sport Algodão",
-   "preco": "R$16,89",
-   "preco_antigo": "",
-   "desconto": "44%",
-   "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-820m7-mn2jtctmlwxs27",
-   "link": "https://s.shopee.com.br/80EdplBoup",
-   "url": "https://shopee.com.br/opaanlp/1262590433/21397762269?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmQAAAAz_kSX9Rf9f08Yi_xm4L09z02q03d6y85Em475GVms56XqZVZf2yhXuufOaavEkaUw048-KEepKuhuY3quKlKCOP8AMh3v0u_zy0_C_Mb5PnptLj1-id0JcVaWfjbyPDX5jwp-yCKw9pxOL8SYvHLM2OfkF8WKQQMTwvUTFsn7B2UIm5_vG3r-VUa-AA6WRLbUpUyejzQ&mmp_pid=an_18303930133&uls_trackid=578jf93r01hp&utm_campaign=id_9oKtsOjZlQf&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fxeptxo2uiqu",
-   "loja": "Shopee",
-   "id": "1796037443118"
-  },
-  {
    "nome": "Kit 8 Pincéis de Maquiagem",
    "preco": "R$14,93",
    "preco_antigo": "",
@@ -1931,8 +1920,16 @@
    "preco": "R$13,99",
    "link": "https://s.shopee.com.br/5fqj4Pwnj8",
    "loja": "Shopee"
+  },
+  {
+   "id": "1796037443118",
+   "num": 154,
+   "nome": "Kit Meias Cano Alto Sport Algodão",
+   "preco": "R$16,89",
+   "link": "https://s.shopee.com.br/80EdplBoup",
+   "loja": "Shopee"
   }
  ],
- "num": 153,
- "ultimo": "2026-12-26 15"
+ "num": 154,
+ "ultimo": "2026-12-28 18"
 }
