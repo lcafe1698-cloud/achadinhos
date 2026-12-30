@@ -212,17 +212,6 @@
    "id": "1795434140507"
   },
   {
-   "nome": "Kit 50 Esponjas de Maquiagem RANCAI",
-   "preco": "R$46,16",
-   "preco_antigo": "",
-   "desconto": "80%",
-   "imagem": "https://down-bs-br.img.susercontent.com/sg-11134201-8259s-mscf2d4nufbb7d",
-   "link": "https://s.shopee.com.br/9pg6ruCK9S",
-   "url": "https://shopee.com.br/opaanlp/1006215031/44866574121?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmQAAAAx6MGqVg_6RlpecYADV5KJ6tTSjzqeWnv8X5l0nbPWRkBQ2TFiqowhdvZRKkKAg8xdsSGhM_PwVO4CiogqEyMnCrS4y67HbltNMOvBL79MKq6nbQ8lpkSiyWHxvoU_5Wi1aebdlfw_e3An6nmh9kS_g2Et_dy0ZTGDqdATNECN188U569us1HiWWoO3e7l-2cVvrt8qVg&mmp_pid=an_18303930133&uls_trackid=576pu6bq00f4&utm_campaign=id_9d6e8sY3XKz&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fw71vutbjh67",
-   "loja": "Shopee",
-   "id": "1795434156060"
-  },
-  {
    "nome": "Porta Utensílios e Talheres de Cozinha",
    "preco": "R$37,26",
    "preco_antigo": "",
@@ -1922,8 +1911,16 @@
    "preco": "R$126,25",
    "link": "https://s.shopee.com.br/2gCxvXorgj",
    "loja": "Shopee"
+  },
+  {
+   "id": "1795434156060",
+   "num": 157,
+   "nome": "Kit 50 Esponjas de Maquiagem RANCAI",
+   "preco": "R$46,16",
+   "link": "https://s.shopee.com.br/9pg6ruCK9S",
+   "loja": "Shopee"
   }
  ],
- "num": 156,
- "ultimo": "2026-12-30 12"
+ "num": 157,
+ "ultimo": "2026-12-30 18"
 }
