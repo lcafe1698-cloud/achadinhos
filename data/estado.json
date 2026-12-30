@@ -652,17 +652,6 @@
    "id": "1796218003081"
   },
   {
-   "nome": "Varinha com Polvo para Gatos",
-   "preco": "R$13,99",
-   "preco_antigo": "",
-   "desconto": "",
-   "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-81ztc-mjs3ost4lb7q2b",
-   "link": "https://s.shopee.com.br/2LaKMsUN4B",
-   "url": "https://shopee.com.br/opaanlp/954431662/58201622757?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTElwAAAAw07hnsOs2D0fy7EXjhOEFODaeHXum2EsBnohVFa71QOu_3ArEjASZ1NA-Yb_iPsdvUOJGUS0zR8D8wRJasgZzwRFQjiLTXJo7ukuOcYtBfc6sdlk4tFnrr1snj1_2dYG4fzEslvxf-RjT87SGE0r_XFpYTp01z1Wikn3CPFPo_yU8--MVJHEHb7QQMryQmlAA8iXs&mmp_pid=an_18303930133&uls_trackid=5794madi01f1&utm_campaign=id_2WCfbRIbBtx&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fxs6x5esifw5",
-   "loja": "Shopee",
-   "id": "1796218004219"
-  },
-  {
    "nome": "Kit 5 Faixas Elásticas para Exercícios",
    "preco": "R$13,50",
    "preco_antigo": "",
@@ -1928,8 +1917,16 @@
    "preco": "R$16,89",
    "link": "https://s.shopee.com.br/80EdplBoup",
    "loja": "Shopee"
+  },
+  {
+   "id": "1796218004219",
+   "num": 155,
+   "nome": "Varinha com Polvo para Gatos",
+   "preco": "R$13,99",
+   "link": "https://s.shopee.com.br/2LaKMsUN4B",
+   "loja": "Shopee"
   }
  ],
- "num": 154,
- "ultimo": "2026-12-28 18"
+ "num": 155,
+ "ultimo": "2026-12-29 21"
 }
