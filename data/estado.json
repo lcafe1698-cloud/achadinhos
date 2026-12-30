@@ -223,17 +223,6 @@
    "id": "1795434156060"
   },
   {
-   "nome": "Escorredor de Louça com Prateleira",
-   "preco": "R$126,25",
-   "preco_antigo": "",
-   "desconto": "46%",
-   "imagem": "https://down-bs-br.img.susercontent.com/br-11134207-820l4-mskx9ro44h6s8a",
-   "link": "https://s.shopee.com.br/2gCxvXorgj",
-   "url": "https://shopee.com.br/opaanlp/1502033542/58214830960?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmQAAAAzIxa1HDovu-bKBMgJx_S2LF1dW3yyBHpgznpJBV3WPBky1GlVRRLhR8bvcHihLeqLvHZnT1xLTV7PC8fmTLVwnTJv7CNUUodjseYeY0oSRw6l2N48CL5pdyvIYoQ4rRvJjAEAGVkrQoCwwiXfpgRXsqeutejxVr_a5sOR-9F_4OD-Yg-otaUjMVgfAYjCLDsGwJ0Jhkw&mmp_pid=an_18303930133&uls_trackid=57721a2m00kf&utm_campaign=id_1Hni7UBRgRF&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fwcwb7jgf23s",
-   "loja": "Shopee",
-   "id": "1795519063055"
-  },
-  {
    "nome": "Porta Utensílios e Talheres de Cozinha",
    "preco": "R$37,26",
    "preco_antigo": "",
@@ -1925,8 +1914,16 @@
    "preco": "R$13,99",
    "link": "https://s.shopee.com.br/2LaKMsUN4B",
    "loja": "Shopee"
+  },
+  {
+   "id": "1795519063055",
+   "num": 156,
+   "nome": "Escorredor de Louça com Prateleira",
+   "preco": "R$126,25",
+   "link": "https://s.shopee.com.br/2gCxvXorgj",
+   "loja": "Shopee"
   }
  ],
- "num": 155,
- "ultimo": "2026-12-29 21"
+ "num": 156,
+ "ultimo": "2026-12-30 12"
 }
