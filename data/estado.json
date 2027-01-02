@@ -619,17 +619,6 @@
    "id": "1796218000525"
   },
   {
-   "nome": "Brinquedo Interativo para Gatos",
-   "preco": "R$15,39",
-   "preco_antigo": "",
-   "desconto": "45%",
-   "imagem": "https://down-bs-br.img.susercontent.com/sg-11134201-22100-6nzg7ya0drivfa",
-   "link": "https://s.shopee.com.br/4fyF9AHV8q",
-   "url": "https://shopee.com.br/opaanlp/541172670/23332251667?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTElwAAAAyyYtdBI-7b8TKMSfTcfJCSlAlCUiS9mqovPDc4ThnvCpmbxgLhYIh7-EU6DXJffYIQzU5RXMsAFytGF5Hkse4k2psY5xfTH-tD6CFELyuEZGpDFTH9pQPSvB5nqdkebF6nS2qRasdX3-b3aAVu6sAxsD_KtZ2nTjzVheriN9CdERZzMOb5KfNrpHPX8CVGaxspPcM&mmp_pid=an_18303930133&uls_trackid=5794maa300f6&utm_campaign=id_53LFb5l5q9h&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fxs6x2db3omh",
-   "loja": "Shopee",
-   "id": "1796218003081"
-  },
-  {
    "nome": "Kit 5 Faixas Elásticas para Exercícios",
    "preco": "R$13,50",
    "preco_antigo": "",
@@ -1919,8 +1908,16 @@
    "preco": "R$46,16",
    "link": "https://s.shopee.com.br/9pg6ruCK9S",
    "loja": "Shopee"
+  },
+  {
+   "id": "1796218003081",
+   "num": 158,
+   "nome": "Brinquedo Interativo para Gatos",
+   "preco": "R$15,39",
+   "link": "https://s.shopee.com.br/4fyF9AHV8q",
+   "loja": "Shopee"
   }
  ],
- "num": 157,
- "ultimo": "2026-12-30 18"
+ "num": 158,
+ "ultimo": "2027-01-01 21"
 }
