@@ -267,17 +267,6 @@
    "id": "1795606040930"
   },
   {
-   "nome": "Extensor Elástico para Exercícios",
-   "preco": "R$15,80",
-   "preco_antigo": "",
-   "desconto": "74%",
-   "imagem": "https://down-bs-br.img.susercontent.com/sg-11134201-825aa-ms7slofzncw667",
-   "link": "https://s.shopee.com.br/9pgA3ljtln",
-   "url": "https://shopee.com.br/opaanlp/1867104152/58216759796?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMc1TPTF0zl9lUk9doKYfbtNkYCBZaTm6dQ6q3WJIrnGYlyLtpSCE1-D6jy2YmlKEe_b7zxJZfI6lpwZ6fqmNpcGhlcnRleHTEmQAAAAwBMT3tgceuzh64sxBLRD-5pgHkOL7FA3_8IOnvDiAYvy5-PDRBKygGjXmRfrwm7n1nv2vK-E_b2uPcxzo8IZQPkk4GD36thMReTnxP7q2pe1HFZv4pV0CXIN3OEtianxzgzFC10Pq0VWsNKSbj8TEAqisNFHHB03Wh5eI-Ackc6LBXjbipfoKI0kjOUmRNsmh1gC8aCw&mmp_pid=an_18303930133&uls_trackid=577aapcv00s2&utm_campaign=id_8FvLI6c1BWL&utm_content=----&utm_medium=affiliates&utm_source=an_18303930133&utm_term=fwiwn241ejdq",
-   "loja": "Shopee",
-   "id": "1795606055065"
-  },
-  {
    "nome": "Kit Faixas Elásticas de Silicone para Treino",
    "preco": "R$27,68",
    "preco_antigo": "",
@@ -1916,8 +1905,16 @@
    "preco": "R$15,39",
    "link": "https://s.shopee.com.br/4fyF9AHV8q",
    "loja": "Shopee"
+  },
+  {
+   "id": "1795606055065",
+   "num": 159,
+   "nome": "Extensor Elástico para Exercícios",
+   "preco": "R$15,80",
+   "link": "https://s.shopee.com.br/9pgA3ljtln",
+   "loja": "Shopee"
   }
  ],
- "num": 158,
- "ultimo": "2027-01-01 21"
+ "num": 159,
+ "ultimo": "2027-01-02 09"
 }
